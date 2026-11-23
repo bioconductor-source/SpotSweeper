@@ -1,6 +1,6 @@
 Package: SpotSweeper
 Title: Spatially-aware quality control for spatial transcriptomics
-Version: 1.9.3
+Version: 1.10.0
 Date: 2026-10-15
 Authors@R: c(
     person("Michael", "Totty", email = "mictott@gmail.com", role = c("aut", "cre"),
